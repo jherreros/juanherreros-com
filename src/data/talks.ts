@@ -165,4 +165,34 @@ export const talks: Talk[] = [
     speakerdeckId: "bc3c25a9aee442fbaffc77dc87dd08ed",
     tags: ["AI", "Self-Service", "Platform Engineering", "Automation", "Observability", "APIs"],
   },
+  {
+    id: "who-owns-the-upgrade",
+    title: "Who Owns the Upgrade? Automating Fleet-Wide Helm Rollouts Without Breaking Prod",
+    event: "Container Days Singapore 2026",
+    date: "2026-10-28T00:00:00Z",
+    description: {
+      en: "The Blueprint Update Orchestrator (BUO): a GitOps-native system that pushes non-breaking Helm chart upgrades to ~200 applications automatically, staged through test, dev and regional prod, landing as signed Git commits with a full audit trail — no PRs, and nobody's values.yaml touched.",
+      es: "El Blueprint Update Orchestrator (BUO): un sistema GitOps-native que empuja actualizaciones de Helm charts no-breaking a ~200 aplicaciones automáticamente, por etapas (test, dev y prod regional), aterrizando como commits firmados en Git con auditoría completa — sin PRs y sin tocar el values.yaml de nadie.",
+      da: "Blueprint Update Orchestrator (BUO): et GitOps-nativt system, der automatisk sender ikke-brydende Helmchart-opgraderinger ud til ~200 applikationer, trininddelt via test, dev og regional prod, og lander som signerede Git-commits med fuld revisionslog — ingen PR'er og ingen rører ved nogens values.yaml."
+    },
+    imageUrl: "/container-days-sg-2026.jpg",
+    slides: "https://speakerdeck.com/jherreros/who-owns-the-upgrade-automating-fleet-wide-helm-rollouts-without-breaking-prod",
+    speakerdeckId: "fa0fd721f74a430d8422f4f8d9ee7cc4",
+    tags: ["Helm", "GitOps", "Platform Engineering", "Automation"],
+  },
+  {
+    id: "building-multi-tenancy-kubernetes",
+    title: "Building Multi-Tenancy on Shared Kubernetes Clusters",
+    event: "Container Days Singapore 2026",
+    date: "2026-10-27T00:00:00Z",
+    description: {
+      en: "Running ~200 applications from ~25 teams on shared Kubernetes clusters in a regulated bank: RBAC, Cilium Network Policies, Pod Security Standards, Kyverno, resource quotas and tainted node pools — every boundary provisioned self-service from a single YAML tenant definition.",
+      es: "Ejecutar ~200 aplicaciones de ~25 equipos en clústeres compartidos de Kubernetes en un banco regulado: RBAC, Network Policies de Cilium, Pod Security Standards, Kyverno, cuotas de recursos y node pools con taints — cada límite aprovisionado como autoservicio desde una única definición YAML de tenant.",
+      da: "At køre ~200 applikationer fra ~25 teams på delte Kubernetes-klustre i en reguleret bank: RBAC, Cilium Network Policies, Pod Security Standards, Kyverno, ressourcekvoter og tainted node pools — hver grænse provisioneret som selvbetjening fra én enkelt YAML-tenantdefinition."
+    },
+    imageUrl: "/container-days-sg-2026-multi-tenancy.jpg",
+    slides: "https://speakerdeck.com/jherreros/building-multi-tenancy-on-shared-kubernetes-clusters",
+    speakerdeckId: "78f2edaa73e840068ce375c12568de49",
+    tags: ["Kubernetes", "Multi-Tenancy", "Security", "Platform Engineering"],
+  },
 ];

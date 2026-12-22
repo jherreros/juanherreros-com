@@ -1,5 +1,6 @@
 
 import { Github, Linkedin } from "lucide-react";
+import { SessionizeIcon, SpeakerDeckIcon } from "@/components/icons/BrandIcons";
 
 export function Footer() {
   return (
@@ -30,6 +31,24 @@ export function Footer() {
               aria-label="LinkedIn"
             >
               <Linkedin className="h-5 w-5" />
+            </a>
+            <a
+              href="https://speakerdeck.com/jherreros"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+              aria-label="Speaker Deck"
+            >
+              <SpeakerDeckIcon className="h-5 w-5" />
+            </a>
+            <a
+              href="https://sessionize.com/jherreros"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+              aria-label="Sessionize"
+            >
+              <SessionizeIcon className="h-5 w-5" />
             </a>
           </div>
         </div>

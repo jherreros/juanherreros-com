@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import { ThemeToggle } from "./ThemeToggle";
 import { LanguageSelector } from "./LanguageSelector";
 import { Github, Linkedin, Menu, X } from "lucide-react";
+import { SessionizeIcon, SpeakerDeckIcon } from "@/components/icons/BrandIcons";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useTranslation } from "@/lib/translations";
@@ -97,6 +98,26 @@ export function Navbar() {
                   <Github size={18} />
                 </a>
               </Button>
+              <Button
+                variant="ghost"
+                size="icon"
+                asChild
+                className="text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors"
+              >
+                <a href="https://speakerdeck.com/jherreros" target="_blank" rel="noopener noreferrer" aria-label="Speaker Deck">
+                  <SpeakerDeckIcon size={18} />
+                </a>
+              </Button>
+              <Button
+                variant="ghost"
+                size="icon"
+                asChild
+                className="text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors"
+              >
+                <a href="https://sessionize.com/jherreros" target="_blank" rel="noopener noreferrer" aria-label="Sessionize">
+                  <SessionizeIcon size={18} />
+                </a>
+              </Button>
             </div>
 
             <LanguageSelector />
@@ -141,7 +162,7 @@ export function Navbar() {
             </Link>
           ))}
 
-          <div className="flex space-x-4 px-4 py-4 mt-2 border-t border-border/50">
+          <div className="flex flex-wrap gap-x-5 gap-y-3 px-4 py-4 mt-2 border-t border-border/50">
             <a
               href="https://linkedin.com/in/juan-herreros-elorza"
               target="_blank"
@@ -157,6 +178,22 @@ export function Navbar() {
               className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2 text-sm"
             >
               <Github size={18} /> GitHub
+            </a>
+            <a
+              href="https://speakerdeck.com/jherreros"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2 text-sm"
+            >
+              <SpeakerDeckIcon size={18} /> Speaker Deck
+            </a>
+            <a
+              href="https://sessionize.com/jherreros"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-primary transition-colors flex items-center gap-2 text-sm"
+            >
+              <SessionizeIcon size={18} /> Sessionize
             </a>
           </div>
         </div>

@@ -28,7 +28,9 @@ type TranslationKey =
   | 'searchPlaceholder'
   | 'noPostsFound'
   | 'loadingPosts'
-  | 'backToTalks';
+  | 'backToTalks'
+  | 'playVideo'
+  | 'viewDetails';
 
 const translations: Record<Language, Record<TranslationKey, string>> = {
   en: {
@@ -60,6 +62,8 @@ const translations: Record<Language, Record<TranslationKey, string>> = {
     noPostsFound: 'No posts found matching your search criteria.',
     loadingPosts: 'Loading posts...',
     backToTalks: 'Back to Talks',
+    playVideo: 'Play video',
+    viewDetails: 'View details',
   },
   es: {
     home: 'Inicio',
@@ -90,6 +94,8 @@ const translations: Record<Language, Record<TranslationKey, string>> = {
     noPostsFound: 'No se encontraron entradas que coincidan con tus criterios de búsqueda.',
     loadingPosts: 'Cargando entradas...',
     backToTalks: 'Volver a Charlas',
+    playVideo: 'Reproducir video',
+    viewDetails: 'Ver detalles',
   },
   da: {
     home: 'Hjem',
@@ -120,6 +126,8 @@ const translations: Record<Language, Record<TranslationKey, string>> = {
     noPostsFound: 'Ingen indlæg fundet, der matcher dine søgekriterier.',
     loadingPosts: 'Indlæser indlæg...',
     backToTalks: 'Tilbage til Foredrag',
+    playVideo: 'Afspil video',
+    viewDetails: 'Se detaljer',
   },
 };
 
